@@ -1,0 +1,91 @@
+# ----------------------------
+# OS Generated Files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Environment Files
+# ----------------------------
+.env
+.env.*
+!.env.example
+
+# ----------------------------
+# Dependency Directories
+# ----------------------------
+node_modules/
+vendor/
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ----------------------------
+# Build / Cache
+# ----------------------------
+dist/
+build/
+.cache/
+.tmp/
+temp/
+
+# ----------------------------
+# Laravel Specific
+# ----------------------------
+/bootstrap/cache/*
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/public/storage
+
+# ----------------------------
+# Composer
+# ----------------------------
+composer.lock
+
+# ----------------------------
+# NPM
+# ----------------------------
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# ----------------------------
+# IDE / Editor
+# ----------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ----------------------------
+# Testing
+# ----------------------------
+/phpunit.xml
+/tests/_output/
+/coverage/
+
+# ----------------------------
+# Misc
+# ----------------------------
+*.sql
+*.sqlite
+*.bak
+*.swp
+*.zip
+*.tar
+*.gz
+
+# ----------------------------
+# Uploads
+# ----------------------------
+uploads/
+public/uploads/
